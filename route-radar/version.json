@@ -1,9 +1,9 @@
 {
-  "versionCode": 18,
-  "versionName": "2.5",
-  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/v18/route-radar-v18.apk",
-  "sha256": "86122e013b3a5a84dfffaa7736e22b8a733af94df649384d88dabf3ea8717ff2",
+  "versionCode": 19,
+  "versionName": "2.6",
+  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/v19/route-radar-v19.apk",
+  "sha256": "0c4ed8615a8efe26ee56076c14303101eb3f22a718296f136572da55c1dde5b5",
   "sizeBytes": 21615042,
-  "notes": "흰 글씨 + 진한 배경색 — 초록 #166534 · 주황 #9B5A00 · 빨강 #E60000 (흰 글씨 대비 4.5:1 이상)",
-  "publishedAt": "2026-12-04T16:39:53+09:00"
+  "notes": "배지 바탕 완전 불투명 — 뒤가 안 비침(알파 255)",
+  "publishedAt": "2026-12-04T16:51:21+09:00"
 }

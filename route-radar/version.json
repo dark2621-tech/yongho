@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "2.2",
-  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/v15/route-radar-v15.apk",
-  "sha256": "2898347f6a47fbc7aec124ab1dc5d7bf5dc82e5a450caa7828e0e37e78d5f638",
-  "sizeBytes": 21602754,
-  "notes": "맨 위 3행 상세 열기 제거(읽기 전용) · 31분+ 순빨강 #FF0000 · 21~30분 노란주황 #F59E0B",
-  "publishedAt": "2026-12-04T13:56:24+09:00"
+  "versionCode": 16,
+  "versionName": "2.3",
+  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/v16/route-radar-v16.apk",
+  "sha256": "97baf2d590c94cd20d964edb3bc4364c436a47c3a964520e5d48432a7bb05d22",
+  "sizeBytes": 21606850,
+  "notes": "배지 작게 · 그 행 위쪽으로 — 차종(다마스·오토바이) 안 가림",
+  "publishedAt": "2026-12-04T15:08:07+09:00"
 }

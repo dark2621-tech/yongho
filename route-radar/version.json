@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/v10/route-radar-v10.apk",
-  "sha256": "6818d3271af016e386f5b00f9d71f4a1884e717ac0d5e45053a0196b5d0292ca",
-  "sizeBytes": 21598658,
-  "notes": "반 화면에서도 목록 10행 · 정차 중에도 시간 표시",
-  "publishedAt": "2026-12-04T12:13:53+09:00"
+  "versionCode": 11,
+  "versionName": "2.0",
+  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/v11/route-radar-v11.apk",
+  "sha256": "e639a13139b1cded8e2c34e9e8de43b726d08dfc5b35b656d43da5c68ecdb19f",
+  "sizeBytes": 21602754,
+  "notes": "배지 분 숫자·잘림·13건·주소 읽기·시간 가드",
+  "publishedAt": "2026-12-04T12:41:26+09:00"
 }

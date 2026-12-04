@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/v6/route-radar-v6.apk",
-  "sha256": "9950007218f79edd916c15898c569c18af8efe20a734d4dcc4bc314a6bfbd150",
-  "sizeBytes": 21574082,
-  "notes": "동선은 화면 따라 90초만 · 상차/하차 순서 · 배지는 상세 옆 시간만 · 실행마다 업데이트 확인",
-  "publishedAt": "2026-12-04T10:56:31+09:00"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/v7/route-radar-v7.apk",
+  "sha256": "172a053b9ec1f2826909b0a43e3d7c029a0ac27fb31092ce5188ea2132361b9a",
+  "sizeBytes": 21586370,
+  "notes": "인성 목록 행에서 바로 시간",
+  "publishedAt": "2026-12-04T11:19:39+09:00"
 }

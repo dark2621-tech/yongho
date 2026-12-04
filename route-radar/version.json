@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "2.3",
-  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/v16/route-radar-v16.apk",
-  "sha256": "97baf2d590c94cd20d964edb3bc4364c436a47c3a964520e5d48432a7bb05d22",
-  "sizeBytes": 21606850,
-  "notes": "배지 작게 · 그 행 위쪽으로 — 차종(다마스·오토바이) 안 가림",
-  "publishedAt": "2026-12-04T15:08:07+09:00"
+  "versionCode": 17,
+  "versionName": "2.4",
+  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/v17/route-radar-v17.apk",
+  "sha256": "59f49740a7f3bed97d59066d61140aaa021503bab963d38c4b6a92558e94f568",
+  "sizeBytes": 21615042,
+  "notes": "청덕·영천·군포부곡 오매칭 수정 — 수도권 법정동 568행 보강 + 타 지방 이탈 차단",
+  "publishedAt": "2026-12-04T15:31:53+09:00"
 }

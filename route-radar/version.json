@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/v8/route-radar-v8.apk",
-  "sha256": "322be06ae3d6f6276b35f2d626825be4a7644266939a6032b104b74b1e776109",
-  "sizeBytes": 21590466,
-  "notes": "상세 바로 옆 배지·하단 오인식·10행 전부",
-  "publishedAt": "2026-12-04T11:43:22+09:00"
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/v9/route-radar-v9.apk",
+  "sha256": "1ed353fa1995b131066ccb6e3ed0d0fc03c7d5bf1aff0e0507f8ecb2dce6a6cb",
+  "sizeBytes": 21594562,
+  "notes": "다운로드 끝나면 설치 확인 창 자동 · 알림 누르면 바로 설치",
+  "publishedAt": "2026-12-04T11:52:19+09:00"
 }

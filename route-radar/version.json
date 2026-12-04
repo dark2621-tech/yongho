@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/v9/route-radar-v9.apk",
-  "sha256": "1ed353fa1995b131066ccb6e3ed0d0fc03c7d5bf1aff0e0507f8ecb2dce6a6cb",
-  "sizeBytes": 21594562,
-  "notes": "다운로드 끝나면 설치 확인 창 자동 · 알림 누르면 바로 설치",
-  "publishedAt": "2026-12-04T11:52:19+09:00"
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/v10/route-radar-v10.apk",
+  "sha256": "17d31fce9981718dfcc2485cc52451f32763fb9770d81f305b04f28ed216998f",
+  "sizeBytes": 21598658,
+  "notes": "반 화면에서도 목록 10행 · 정차 중에도 시간 표시",
+  "publishedAt": "2026-12-04T12:09:44+09:00"
 }

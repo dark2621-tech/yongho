@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "2.0",
-  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/v13/route-radar-v13.apk",
-  "sha256": "a539574ad1b8d0b2b280e5dbf38472413c14943f59bf12e053ca4c669a694cee",
-  "sizeBytes": 21602754,
-  "notes": "배지 시간만·색 대역(초록/주황/빨강)",
-  "publishedAt": "2026-12-04T13:02:57+09:00"
+  "versionCode": 14,
+  "versionName": "2.1",
+  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/v14/route-radar-v14.apk",
+  "sha256": "58c7d39acd505fe2fb1a3b6dcbb1c0db5b46cc4c6b1d48bb811b82aa485977f8",
+  "sizeBytes": 21610946,
+  "notes": "시간만·색 바탕 배지·퀵메이트 없이 10행·동선 문구 제거·맨 위 3행 상세주소 읽기",
+  "publishedAt": "2026-12-04T13:23:17+09:00"
 }

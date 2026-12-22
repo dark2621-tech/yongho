@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/jijik-v2/jijik-v4.apk",
-  "sha256": "b20da337877563a690dda919e2a372a8fc66a8bd448608a4767b9739196ed3f2",
-  "sizeBytes": 21492162,
-  "notes": "노드와 병렬 캡처 · 정확한 1초 간격 · OCR 상시 예열"
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/jijik-v2/jijik-v5.apk",
+  "sha256": "f19be362a0a2af8f19312a625546b649ea577c7315022e9201633711bded26f4",
+  "sizeBytes": 21508546,
+  "notes": "좌표 우선(fast path) 탭 · 창 변화 즉시 감지 · 0.3초 검증·폴백"
 }

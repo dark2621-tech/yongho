@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/jijik-v2/jijik-v5.apk",
-  "sha256": "f19be362a0a2af8f19312a625546b649ea577c7315022e9201633711bded26f4",
-  "sizeBytes": 21508546,
-  "notes": "좌표 우선(fast path) 탭 · 창 변화 즉시 감지 · 0.3초 검증·폴백"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/dark2621-tech/yongho/releases/download/jijik-v2/jijik-v6.apk",
+  "sha256": "14a8ec734994d19a26a571e50f5ebd58c6cf021f94d341603f7933c58edcc5c1",
+  "sizeBytes": 21496258,
+  "notes": "v1.3 동작 복구 (v1.4 되돌림) · 탭 지연 기록 유지"
 }
